@@ -7,7 +7,7 @@
 //   2) Boletín Oficial: ¿cuál es el último mes publicado en las 3 plataformas?
 //   3) Farmacias de turno: ¿hay cronograma para el mes en curso?
 //
-// Última sincronización: 2026-11-29T17:26:21.875Z
+// Última sincronización: 2026-11-30T21:55:07.647Z
 //
 // Política de honestidad: si una verificación no puede determinar el estado
 // con evidencia textual del HTML servido, el resultado es "indeterminado"
@@ -45,7 +45,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "brechaIdRelacionada": "con-cv-concejales-incompletos",
     "url": "https://concejosunchales.gob.ar/concejales-actuales.aspx",
     "estadoHttp": 200,
-    "fechaVerificacion": "2026-11-29T17:26:14.729Z",
+    "fechaVerificacion": "2026-11-30T21:55:01.220Z",
     "resultado": "ok",
     "hallazgos": [
       "6 de 6 apellidos vigentes detectados en el HTML: Delmastro, Nicolau, Cattaneo, Astor, Torriri, Balduino.",
@@ -69,7 +69,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "brechaIdRelacionada": "pre-boletin-oficial-municipal",
     "url": "https://sunchales.gob.ar/boletines-oficiales | https://sunchales.miportal.ar/digesto | https://boletinoficial.sunchales.gob.ar/",
     "estadoHttp": 404,
-    "fechaVerificacion": "2026-11-29T17:26:19.583Z",
+    "fechaVerificacion": "2026-11-30T21:55:05.729Z",
     "resultado": "indeterminado",
     "hallazgos": [
       "[drupal-legacy] HTTP 404 Not Found (HTTP 404)",
@@ -111,49 +111,24 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "id": "farmacias-turno",
     "brechaIdRelacionada": "sal-farmacias-turno-desactualizado",
     "url": "https://sunchales.gob.ar/farmacias-de-turno/",
-    "estadoHttp": 200,
-    "fechaVerificacion": "2026-11-29T17:26:21.875Z",
-    "resultado": "desactualizado",
+    "estadoHttp": 404,
+    "fechaVerificacion": "2026-11-30T21:55:07.647Z",
+    "resultado": "error",
     "hallazgos": [
-      "Meses mencionados en la página: enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, setiembre, octubre, noviembre.",
-      "Cronograma más reciente identificable por filename de imagen subida: junio de 2026.",
-      "El cronograma más reciente publicado está 5 mes(es) por detrás del mes en curso."
+      "No se pudo acceder a la página: HTTP 404 Not Found."
     ],
-    "meta": {
-      "mesActual": {
-        "anio": 2026,
-        "mes": 11
-      },
-      "cronogramaMasReciente": {
-        "anio": 2026,
-        "mes": 6
-      },
-      "mesesDetectadosEnPagina": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ]
-    }
+    "meta": {}
   }
 ];
 
 export const verificacionesAuditoriaMeta = {
-  sincronizadoEl: "2026-11-29T17:26:21.875Z",
+  sincronizadoEl: "2026-11-30T21:55:07.647Z",
   total: 3,
   resultadosPorTipo: {
     ok: 1,
-    desactualizado: 1,
+    desactualizado: 0,
     indeterminado: 1,
-    error: 0,
+    error: 1,
   },
 } as const;
 
