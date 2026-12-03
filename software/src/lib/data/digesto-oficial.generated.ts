@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-02
+ * Generado el: 2026-12-03
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1146,6 +1146,17 @@ export const normasOficiales: NormaOficial[] = [
   {id:1381, tipo:"Resolución", numero:"4399", anio:2026, fecha:"2026-10-01", titulo:"4399/2026 - Contrata personal para las diferentes Secretarías y Subsecretarías.", pdf:"1381-digesto.pdf"},
   {id:1382, tipo:"Decreto", numero:"3666", anio:2026, fecha:"2026-11-17", titulo:"3666/2026 - Llama a Licitación Pública N° 4/2026 para la ejecución de la obra \"REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD - MUNICIPALIDAD DE SUNCHALES - DEPARTAMENTO CASTELLANOS\"", pdf:"1382-digesto.pdf"},
   {id:1383, tipo:"Decreto", numero:"3665", anio:2026, fecha:"2026-11-17", titulo:"3665/2026 - Aprueba el Informe de la Comisión de Preadjudicación y adjudica la Licitación Pública N° 03/2026.", pdf:"1383-digesto.pdf"},
+  {id:1384, tipo:"Ordenanza", numero:"3310", anio:2026, fecha:"2026-11-27", titulo:"3310/2026 - Dispone, para el ejercicio fiscal 2027, un incremento del 20% sobre la tasa testigo para la determinación del Impuesto Patente Única sobre Vehículos.", pdf:"1384-digesto.pdf"},
+  {id:1385, tipo:"Ordenanza", numero:"3311", anio:2026, fecha:"2026-11-27", titulo:"3311/2026 - Considera falta municipal la comercialización de medicamentos en establecimientos comerciales cuando dicha actividad se encuentre prohibida o restringida por la Ley Provincial N° 2287", pdf:"1385-digesto.pdf"},
+  {id:1386, tipo:"Decreto", numero:"3673", anio:2026, fecha:"2026-11-27", titulo:"3673/2026 - Promulga la Ordenanza N° 3311/2026", pdf:null},
+  {id:1387, tipo:"Decreto", numero:"3664", anio:2026, fecha:"2026-11-17", titulo:"3664/2026 - Declara de Interés Cultural Municipal el 50° Aniversario de la conformación del Centro de Estudios de la Lengua Sunchales.", pdf:"1387-digesto.pdf"},
+  {id:1388, tipo:"Decreto", numero:"3667", anio:2026, fecha:"2026-11-19", titulo:"3667/2026 - Declara de Interés Municipal el 50° Aniversario de la Iglesia Visión de Futuro en Sunchales.", pdf:"1388-digesto.pdf"},
+  {id:1389, tipo:"Decreto", numero:"3668", anio:2026, fecha:"2026-11-20", titulo:"3668/2026 - Apertura de cuenta con destino específico previsto en la Ordenanza N° 3303/2026.", pdf:"1389-digesto.pdf"},
+  {id:1390, tipo:"Decreto", numero:"3669", anio:2026, fecha:"2026-11-24", titulo:"3669/2026 - Adjudica la ejecución del proyecto \"Pavimentación calles urbanas\" de la Licitación Pública Nacional N° 02/2026.", pdf:"1390-digesto.pdf"},
+  {id:1391, tipo:"Decreto", numero:"3671", anio:2026, fecha:"2026-11-24", titulo:"3671/2026 - Aprueba el orden de mérito de los concursos internos convocados por Decretos N° 3620, 3619 y 3618.", pdf:"1391-digesto.pdf"},
+  {id:1392, tipo:"Decreto", numero:"3672", anio:2026, fecha:"2026-11-27", titulo:"3672/2026 - Promulga la Ordenanza N° 3310/2026.", pdf:"1392-digesto.pdf"},
+  {id:1393, tipo:"Resolución", numero:"4413", anio:2026, fecha:"2026-11-16", titulo:"4413/2026 - Rechaza el recurso de reconsideración interpuesto por los Sres. J. F. Pinardello y J. R. Ringelstein.", pdf:"1393-digesto.pdf"},
+  {id:1394, tipo:"Decreto", numero:"3670", anio:2026, fecha:"2026-11-24", titulo:"3670/2026 - Declara de Interés Municipal el 30 Aniversario de la creación de la Comisión Vecinal del Barrio Centro.", pdf:"1394-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =
