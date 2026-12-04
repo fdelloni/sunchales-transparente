@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T11:17:18.861Z",
+  "actualizado": "2026-12-04T18:01:41.412Z",
   "pdfs": [
     {
       "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5615.Boletín Informativo Período Noviembre Diciembre.pdf",
@@ -13720,7 +13720,7 @@
       "rutaLocal": "proyectos/en-tratamiento/link.5862.3243DEM.pdf",
       "nombreArchivo": "link.5862.3243DEM.pdf",
       "textoEnlace": "26/11/26 - Expte. N°3243. P. de O. Autoriza al DEM a realizar modificaciones presupuestarias para ampliar los créditos de las partidas correspondientes a gastos en personal.-",
-      "fechaContexto": null,
+      "fechaContexto": "03/12/26",
       "tamanioBytes": 7450104,
       "hashSha256": "c0bad2374b5ae232fbd69040f27c8f0aa2d87d3ac7a90f5fa666506309b5ab8a",
       "descargadoEl": "2026-11-27T18:43:23.484Z",
@@ -13740,9 +13740,37 @@
       "descargadoEl": "2026-11-27T18:43:23.696Z",
       "textoExtraido": true,
       "tamanioTextoBytes": 0
+    },
+    {
+      "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5869.3253AS-PS.pdf",
+      "categoria": "proyectos-en-tratamiento",
+      "categoriaDescripcion": "Proyectos en estado parlamentario",
+      "rutaLocal": "proyectos/en-tratamiento/link.5869.3253AS-PS.pdf",
+      "nombreArchivo": "link.5869.3253AS-PS.pdf",
+      "textoEnlace": "03/12/26 - Expte. N°3253. P. de O. Crea el Registro de Consorcios de Propietarios de Propiedad Horizontal.-",
+      "fechaContexto": null,
+      "tamanioBytes": 248862,
+      "hashSha256": "076eacd52c292374e707ad5f2b506640c82a606bffa11856f9621da9b8efdaca",
+      "descargadoEl": "2026-12-04T17:47:38.371Z",
+      "textoExtraido": true,
+      "tamanioTextoBytes": 8821
+    },
+    {
+      "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5870.3254DEM.pdf",
+      "categoria": "proyectos-en-tratamiento",
+      "categoriaDescripcion": "Proyectos en estado parlamentario",
+      "rutaLocal": "proyectos/en-tratamiento/link.5870.3254DEM.pdf",
+      "nombreArchivo": "link.5870.3254DEM.pdf",
+      "textoEnlace": "03/12/26 - Expte. N°3254. P. de O. Establece el marco normativo integral para la protección, conservación, investigación y puesta en valor del patrimonio natural, cultural e histórico de nuestra ciudad.-",
+      "fechaContexto": null,
+      "tamanioBytes": 2355391,
+      "hashSha256": "2fdbda691bb977a0059ea11c7c40a4211c2fc2e8c5e69e7c88b3acd9d1ffc854",
+      "descargadoEl": "2026-12-04T17:47:39.627Z",
+      "textoExtraido": true,
+      "tamanioTextoBytes": 0
     }
   ],
-  "totalPdfs": 981,
-  "procesado": "2026-12-03T11:18:29.422Z",
-  "totalConTexto": 981
+  "totalPdfs": 983,
+  "procesado": "2026-12-04T18:02:48.276Z",
+  "totalConTexto": 983
 }
