@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:03:48.744Z",
+  "actualizado": "2026-12-05T18:38:00.348Z",
   "normas": {
     "4943": {
       "estado": "ok",
@@ -4515,6 +4515,15 @@
       "chars": 1072,
       "sha256Pdf": "0904a9ab7af812b0",
       "extraidoEl": "2026-11-27T19:20:36.604Z"
+    },
+    "5461": {
+      "estado": "ok",
+      "titulo": "Minuta 1399/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 1188,
+      "sha256Pdf": "f0f4c18bf54ccd2d",
+      "extraidoEl": "2026-12-05T18:37:59.934Z"
     }
   }
 }
