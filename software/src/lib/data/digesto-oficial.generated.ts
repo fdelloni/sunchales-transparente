@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-08
+ * Generado el: 2026-12-09
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1157,6 +1157,8 @@ export const normasOficiales: NormaOficial[] = [
   {id:1392, tipo:"Decreto", numero:"3672", anio:2026, fecha:"2026-11-27", titulo:"3672/2026 - Promulga la Ordenanza N° 3310/2026.", pdf:"1392-digesto.pdf"},
   {id:1393, tipo:"Resolución", numero:"4413", anio:2026, fecha:"2026-11-16", titulo:"4413/2026 - Rechaza el recurso de reconsideración interpuesto por los Sres. J. F. Pinardello y J. R. Ringelstein.", pdf:"1393-digesto.pdf"},
   {id:1394, tipo:"Decreto", numero:"3670", anio:2026, fecha:"2026-11-24", titulo:"3670/2026 - Declara de Interés Municipal el 30 Aniversario de la creación de la Comisión Vecinal del Barrio Centro.", pdf:"1394-digesto.pdf"},
+  {id:1399, tipo:"Decreto", numero:"3674", anio:2026, fecha:"2026-12-03", titulo:"3674/2026 - Promulga la Ordenanza N° 3312/2026", pdf:"1399-digesto.pdf"},
+  {id:1400, tipo:"Ordenanza", numero:"3312", anio:2026, fecha:"2026-12-03", titulo:"3312/2026 - Autoriza al DEM a solicitar al Gobierno Provincial un aporte no reintegrable correspondiente al Fondo de Obras Menores del año 2026.", pdf:"1400-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =

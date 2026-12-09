@@ -4,7 +4,7 @@
 // Fuente oficial:
 // https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/
 //
-// Última sincronización: 2026-12-08T21:02:06.202Z
+// Última sincronización: 2026-12-09T23:48:10.709Z
 // Total licitaciones extraídas: 68
 
 export type ProcedimientoOficial =
@@ -79,6 +79,11 @@ export const licitacionesOficiales: LicitacionOficial[] = [
         "nombre": "Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD",
         "tipo": "pliego",
         "url": "https://sunchales.gob.ar/wp-content/uploads/2026/11/Pliego-de-Bases-y-Condiciones_REHABILITACION-DEL-PREDIO-FERROVIARIO-DE-LA-CIUDAD.pdf"
+      },
+      {
+        "nombre": "Enmienda N° 1",
+        "tipo": "enmienda",
+        "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N°-1-1.pdf"
       },
       {
         "nombre": "01_BR_ARQ_RE_PL_PLANTA EXISTENTE",
@@ -2411,7 +2416,7 @@ export const licitacionesOficiales: LicitacionOficial[] = [
 
 export const licitacionesMeta = {
   fuenteUrl: "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
-  sincronizadoEl: "2026-12-08T21:02:06.202Z",
+  sincronizadoEl: "2026-12-09T23:48:10.709Z",
   total: 68,
   porAnio: {
   "2016": 8,
