@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T00:35:47.931Z",
+  "actualizado": "2026-12-12T03:01:40.465Z",
   "normas": {
     "4943": {
       "estado": "ok",
@@ -4524,6 +4524,99 @@
       "chars": 1188,
       "sha256Pdf": "f0f4c18bf54ccd2d",
       "extraidoEl": "2026-12-05T18:37:59.934Z"
+    },
+    "5462": {
+      "estado": "sin-texto",
+      "titulo": "Ordenanza 3310/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "pdfBytes": 624412
+    },
+    "5463": {
+      "estado": "sin-texto",
+      "titulo": "Ordenanza 3311/2026",
+      "anio": 2026,
+      "paginas": 2,
+      "pdfBytes": 816667
+    },
+    "5464": {
+      "estado": "sin-texto",
+      "titulo": "Ordenanza 3312/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "pdfBytes": 492239
+    },
+    "5465": {
+      "estado": "ok",
+      "titulo": "Resolución 892/2026",
+      "anio": 2026,
+      "paginas": 2,
+      "chars": 2421,
+      "sha256Pdf": "8ca9a05d165132fe",
+      "extraidoEl": "2026-12-12T03:01:37.026Z"
+    },
+    "5466": {
+      "estado": "ok",
+      "titulo": "Resolución 893/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 1235,
+      "sha256Pdf": "cc01d090f88d814b",
+      "extraidoEl": "2026-12-12T03:01:37.498Z"
+    },
+    "5467": {
+      "estado": "ok",
+      "titulo": "Resolución 894/2026",
+      "anio": 2026,
+      "paginas": 2,
+      "chars": 3788,
+      "sha256Pdf": "0925695c50b2776c",
+      "extraidoEl": "2026-12-12T03:01:37.968Z"
+    },
+    "5468": {
+      "estado": "ok",
+      "titulo": "Resolución 895/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 1456,
+      "sha256Pdf": "a479218331aa13db",
+      "extraidoEl": "2026-12-12T03:01:38.435Z"
+    },
+    "5469": {
+      "estado": "ok",
+      "titulo": "Declaración 563/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 923,
+      "sha256Pdf": "2229ccf644d4afc5",
+      "extraidoEl": "2026-12-12T03:01:35.066Z"
+    },
+    "5470": {
+      "estado": "ok",
+      "titulo": "Declaración 564/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 851,
+      "sha256Pdf": "95b09e5c34a283fd",
+      "extraidoEl": "2026-12-12T03:01:35.593Z"
+    },
+    "5471": {
+      "estado": "ok",
+      "titulo": "Resolución 896/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "chars": 1092,
+      "sha256Pdf": "fcf6f71468c369a3",
+      "extraidoEl": "2026-12-12T03:01:36.065Z"
+    },
+    "5472": {
+      "estado": "ok",
+      "titulo": "Minuta 1400/2026",
+      "anio": 2026,
+      "paginas": 2,
+      "chars": 2846,
+      "sha256Pdf": "454f2c061dd3938f",
+      "extraidoEl": "2026-12-12T03:01:36.543Z"
     }
   }
 }
