@@ -7,7 +7,7 @@
 //   2) Boletín Oficial: ¿cuál es el último mes publicado en las 3 plataformas?
 //   3) Farmacias de turno: ¿hay cronograma para el mes en curso?
 //
-// Última sincronización: 2026-12-14T00:28:02.737Z
+// Última sincronización: 2026-12-15T06:03:22.043Z
 //
 // Política de honestidad: si una verificación no puede determinar el estado
 // con evidencia textual del HTML servido, el resultado es "indeterminado"
@@ -45,7 +45,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "brechaIdRelacionada": "con-cv-concejales-incompletos",
     "url": "https://concejosunchales.gob.ar/concejales-actuales.aspx",
     "estadoHttp": 200,
-    "fechaVerificacion": "2026-12-14T00:27:57.057Z",
+    "fechaVerificacion": "2026-12-15T06:03:15.794Z",
     "resultado": "ok",
     "hallazgos": [
       "6 de 6 apellidos vigentes detectados en el HTML: Delmastro, Nicolau, Cattaneo, Astor, Torriri, Balduino.",
@@ -69,7 +69,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "brechaIdRelacionada": "pre-boletin-oficial-municipal",
     "url": "https://sunchales.gob.ar/boletines-oficiales | https://sunchales.miportal.ar/digesto | https://boletinoficial.sunchales.gob.ar/",
     "estadoHttp": 404,
-    "fechaVerificacion": "2026-12-14T00:28:01.010Z",
+    "fechaVerificacion": "2026-12-15T06:03:20.415Z",
     "resultado": "indeterminado",
     "hallazgos": [
       "[drupal-legacy] HTTP 404 Not Found (HTTP 404)",
@@ -112,7 +112,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
     "brechaIdRelacionada": "sal-farmacias-turno-desactualizado",
     "url": "https://sunchales.gob.ar/farmacias-de-turno/",
     "estadoHttp": 404,
-    "fechaVerificacion": "2026-12-14T00:28:02.737Z",
+    "fechaVerificacion": "2026-12-15T06:03:22.043Z",
     "resultado": "error",
     "hallazgos": [
       "No se pudo acceder a la página: HTTP 404 Not Found."
@@ -122,7 +122,7 @@ export const verificacionesAuditoria: VerificacionAuditoria[] = [
 ];
 
 export const verificacionesAuditoriaMeta = {
-  sincronizadoEl: "2026-12-14T00:28:02.737Z",
+  sincronizadoEl: "2026-12-15T06:03:22.043Z",
   total: 3,
   resultadosPorTipo: {
     ok: 1,
