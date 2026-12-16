@@ -4,7 +4,7 @@
 // Fuente oficial:
 // https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/
 //
-// Última sincronización: 2026-12-15T05:57:25.726Z
+// Última sincronización: 2026-12-16T04:00:35.686Z
 // Total licitaciones extraídas: 68
 
 export type ProcedimientoOficial =
@@ -84,6 +84,11 @@ export const licitacionesOficiales: LicitacionOficial[] = [
         "nombre": "Enmienda N° 1",
         "tipo": "enmienda",
         "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N°-1-1.pdf"
+      },
+      {
+        "nombre": "Enmienda N° 2.",
+        "tipo": "enmienda",
+        "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N°-2.pdf"
       },
       {
         "nombre": "01_BR_ARQ_RE_PL_PLANTA EXISTENTE",
@@ -2416,7 +2421,7 @@ export const licitacionesOficiales: LicitacionOficial[] = [
 
 export const licitacionesMeta = {
   fuenteUrl: "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
-  sincronizadoEl: "2026-12-15T05:57:25.726Z",
+  sincronizadoEl: "2026-12-16T04:00:35.686Z",
   total: 68,
   porAnio: {
   "2016": 8,
