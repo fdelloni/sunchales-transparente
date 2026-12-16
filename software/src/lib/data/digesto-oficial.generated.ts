@@ -1159,6 +1159,12 @@ export const normasOficiales: NormaOficial[] = [
   {id:1394, tipo:"Decreto", numero:"3670", anio:2026, fecha:"2026-11-24", titulo:"3670/2026 - Declara de Interés Municipal el 30 Aniversario de la creación de la Comisión Vecinal del Barrio Centro.", pdf:"1394-digesto.pdf"},
   {id:1399, tipo:"Decreto", numero:"3674", anio:2026, fecha:"2026-12-03", titulo:"3674/2026 - Promulga la Ordenanza N° 3312/2026", pdf:"1399-digesto.pdf"},
   {id:1400, tipo:"Ordenanza", numero:"3312", anio:2026, fecha:"2026-12-03", titulo:"3312/2026 - Autoriza al DEM a solicitar al Gobierno Provincial un aporte no reintegrable correspondiente al Fondo de Obras Menores del año 2026.", pdf:"1400-digesto.pdf"},
+  {id:1401, tipo:"Decreto", numero:"3678", anio:2026, fecha:"2026-12-15", titulo:"3678/2026 - Declara de Interés Educativo Municipal el proyecto \"Biomateriales, nuevas alternativas para el ambiente\".", pdf:"1401-digesto.pdf"},
+  {id:1402, tipo:"Decreto", numero:"3677", anio:2026, fecha:"2026-12-14", titulo:"3677/2026 - Promulga la Ordenanza N° 3314/2026.", pdf:"1402-digesto.pdf"},
+  {id:1403, tipo:"Decreto", numero:"3675", anio:2026, fecha:"2026-12-14", titulo:"3675/2026 - Aprueba el Reglamento de Funcionamiento del Servicio \"Incubadora de Empresas - Casa del Emprendedor\".", pdf:"1403-digesto.pdf"},
+  {id:1404, tipo:"Decreto", numero:"3676", anio:2026, fecha:"2026-12-14", titulo:"3676/2026 - Promulga la Ordenanza N° 3313/2026.", pdf:"1404-digesto.pdf"},
+  {id:1405, tipo:"Ordenanza", numero:"3314", anio:2026, fecha:"2026-12-14", titulo:"3314/2026 - Establece período de sesiones.", pdf:"1405-digesto.pdf"},
+  {id:1406, tipo:"Ordenanza", numero:"3313", anio:2026, fecha:"2026-12-14", titulo:"3313/2026 - Aprueba el régimen tarifario para la prestación del servicio de agua potable.", pdf:"1406-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =
