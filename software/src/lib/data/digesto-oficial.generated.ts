@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-16
+ * Generado el: 2026-12-17
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1165,6 +1165,8 @@ export const normasOficiales: NormaOficial[] = [
   {id:1404, tipo:"Decreto", numero:"3676", anio:2026, fecha:"2026-12-14", titulo:"3676/2026 - Promulga la Ordenanza N° 3313/2026.", pdf:"1404-digesto.pdf"},
   {id:1405, tipo:"Ordenanza", numero:"3314", anio:2026, fecha:"2026-12-14", titulo:"3314/2026 - Establece período de sesiones.", pdf:"1405-digesto.pdf"},
   {id:1406, tipo:"Ordenanza", numero:"3313", anio:2026, fecha:"2026-12-14", titulo:"3313/2026 - Aprueba el régimen tarifario para la prestación del servicio de agua potable.", pdf:"1406-digesto.pdf"},
+  {id:1407, tipo:"Decreto", numero:"3679", anio:2026, fecha:"2026-12-15", titulo:"3679/2026 - Promulga la Ordenanza N° 3315/2026.", pdf:"1407-digesto.pdf"},
+  {id:1408, tipo:"Ordenanza", numero:"3615", anio:2026, fecha:"2026-12-15", titulo:"3615/2026 - Autoriza al DEM a efectuar, durante lo que resta del Ejercicio 2026, modificaciones presupuestarias.", pdf:"1408-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =

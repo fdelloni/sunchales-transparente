@@ -4,7 +4,7 @@
 // Fuente oficial:
 // https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/
 //
-// Última sincronización: 2026-12-16T19:13:56.957Z
+// Última sincronización: 2026-12-17T15:31:15.075Z
 // Total licitaciones extraídas: 68
 
 export type ProcedimientoOficial =
@@ -89,6 +89,11 @@ export const licitacionesOficiales: LicitacionOficial[] = [
         "nombre": "Enmienda N° 2.",
         "tipo": "enmienda",
         "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N°-2.pdf"
+      },
+      {
+        "nombre": "Enmienda N° 3.",
+        "tipo": "enmienda",
+        "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N°-3.pdf"
       },
       {
         "nombre": "Aclaración sin consulta.",
@@ -2426,7 +2431,7 @@ export const licitacionesOficiales: LicitacionOficial[] = [
 
 export const licitacionesMeta = {
   fuenteUrl: "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
-  sincronizadoEl: "2026-12-16T19:13:56.957Z",
+  sincronizadoEl: "2026-12-17T15:31:15.075Z",
   total: 68,
   porAnio: {
   "2016": 8,
