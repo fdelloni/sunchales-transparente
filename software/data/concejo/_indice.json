@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:53:02.885Z",
+  "actualizado": "2026-12-18T15:51:44.120Z",
   "pdfs": [
     {
       "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5615.Boletín Informativo Período Noviembre Diciembre.pdf",
@@ -13426,7 +13426,7 @@
       "rutaLocal": "proyectos/en-tratamiento/link.5798.3178DEM.pdf",
       "nombreArchivo": "link.5798.3178DEM.pdf",
       "textoEnlace": "10/09/26 - Expte. N°3178. P. de O. Declara la baja de las obras de pavimentación de calle Balbín dispuesta por Ordenanzas N°3062 y 3073 y ordena la devolución a los contribuyentes de las sumas recaudadas .-",
-      "fechaContexto": "29/10/26",
+      "fechaContexto": "12/11/26",
       "tamanioBytes": 654672,
       "hashSha256": "277895c69ccc4845aa525696bef879adaadd68a38bd9065b77dfad4aff928ca2",
       "descargadoEl": "2026-09-11T13:18:34.014Z",
@@ -13524,7 +13524,7 @@
       "rutaLocal": "proyectos/en-tratamiento/link.5814.3198LLA.pdf",
       "nombreArchivo": "link.5814.3198LLA.pdf",
       "textoEnlace": "24/09/26 - Expte. N°3198. P. de O. Crea el “Régimen Municipal de Incentivo a las Inversiones Productivas”.-",
-      "fechaContexto": "10/12/26",
+      "fechaContexto": null,
       "tamanioBytes": 225624,
       "hashSha256": "96e62b70a5c6a637a6d7027375b33507d3860a8a78deb6a1731169b86bd74ec8",
       "descargadoEl": "2026-09-25T14:28:35.027Z",
@@ -13748,7 +13748,7 @@
       "rutaLocal": "proyectos/en-tratamiento/link.5869.3253AS-PS.pdf",
       "nombreArchivo": "link.5869.3253AS-PS.pdf",
       "textoEnlace": "03/12/26 - Expte. N°3253. P. de O. Crea el Registro de Consorcios de Propietarios de Propiedad Horizontal.-",
-      "fechaContexto": null,
+      "fechaContexto": "17/12/26",
       "tamanioBytes": 248862,
       "hashSha256": "076eacd52c292374e707ad5f2b506640c82a606bffa11856f9621da9b8efdaca",
       "descargadoEl": "2026-12-04T17:47:38.371Z",
@@ -13762,7 +13762,7 @@
       "rutaLocal": "proyectos/en-tratamiento/link.5870.3254DEM.pdf",
       "nombreArchivo": "link.5870.3254DEM.pdf",
       "textoEnlace": "03/12/26 - Expte. N°3254. P. de O. Establece el marco normativo integral para la protección, conservación, investigación y puesta en valor del patrimonio natural, cultural e histórico de nuestra ciudad.-",
-      "fechaContexto": null,
+      "fechaContexto": "17/12/26",
       "tamanioBytes": 2355391,
       "hashSha256": "2fdbda691bb977a0059ea11c7c40a4211c2fc2e8c5e69e7c88b3acd9d1ffc854",
       "descargadoEl": "2026-12-04T17:47:39.627Z",
@@ -13782,9 +13782,37 @@
       "descargadoEl": "2026-12-12T02:12:35.817Z",
       "textoExtraido": true,
       "tamanioTextoBytes": 1178
+    },
+    {
+      "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5884.3272AS-PS.pdf",
+      "categoria": "proyectos-en-tratamiento",
+      "categoriaDescripcion": "Proyectos en estado parlamentario",
+      "rutaLocal": "proyectos/en-tratamiento/link.5884.3272AS-PS.pdf",
+      "nombreArchivo": "link.5884.3272AS-PS.pdf",
+      "textoEnlace": "17/12/26 - Expte. N°3272. P. de O. Dispone regulaciones relativas a la realización de eventos así como de los establecimientos a donde se lleven a cabo y deroga la Ordenanza N°2431.-",
+      "fechaContexto": null,
+      "tamanioBytes": 275035,
+      "hashSha256": "94d34acdbee9498abab6019a11a8f2cbdc092c185e97497fd6df63a180b44856",
+      "descargadoEl": "2026-12-18T15:39:08.070Z",
+      "textoExtraido": true,
+      "tamanioTextoBytes": 37721
+    },
+    {
+      "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5885.3273DEM.pdf",
+      "categoria": "proyectos-en-tratamiento",
+      "categoriaDescripcion": "Proyectos en estado parlamentario",
+      "rutaLocal": "proyectos/en-tratamiento/link.5885.3273DEM.pdf",
+      "nombreArchivo": "link.5885.3273DEM.pdf",
+      "textoEnlace": "17/12/26 - Expte. N°3273. P. de O. Aprueba el Plan de Mejoras y Desarrollo en materia de cloacas 2027.-",
+      "fechaContexto": null,
+      "tamanioBytes": 269017,
+      "hashSha256": "8899d5c65a10676eb6cd20ab2534fc718ac370f4186ba2bb6869a6e36da24b99",
+      "descargadoEl": "2026-12-18T15:39:09.864Z",
+      "textoExtraido": true,
+      "tamanioTextoBytes": 3002
     }
   ],
-  "totalPdfs": 984,
-  "procesado": "2026-12-17T15:54:15.044Z",
-  "totalConTexto": 984
+  "totalPdfs": 986,
+  "procesado": "2026-12-18T15:52:54.715Z",
+  "totalConTexto": 986
 }
