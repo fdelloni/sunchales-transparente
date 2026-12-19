@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:17:13.897Z",
+  "actualizado": "2026-12-19T15:21:35.436Z",
   "normas": {
     "4943": {
       "estado": "ok",
@@ -4617,6 +4617,40 @@
       "chars": 2846,
       "sha256Pdf": "454f2c061dd3938f",
       "extraidoEl": "2026-12-12T03:01:36.543Z"
+    },
+    "5473": {
+      "estado": "ok",
+      "titulo": "Resolución 897/2026",
+      "anio": 2026,
+      "paginas": 3,
+      "chars": 6487,
+      "sha256Pdf": "fe3f461dbd797047",
+      "extraidoEl": "2026-12-19T15:21:32.584Z"
+    },
+    "5474": {
+      "estado": "ok",
+      "titulo": "Ordenanza 3313/2026",
+      "anio": 2026,
+      "paginas": 53,
+      "chars": 115895,
+      "sha256Pdf": "16fbbb5f40b451bd",
+      "extraidoEl": "2026-12-19T15:21:33.976Z"
+    },
+    "5475": {
+      "estado": "sin-texto",
+      "titulo": "Ordenanza 3314/2026",
+      "anio": 2026,
+      "paginas": 1,
+      "pdfBytes": 593066
+    },
+    "5476": {
+      "estado": "ok",
+      "titulo": "Ordenanza 3315/2026",
+      "anio": 2026,
+      "paginas": 4,
+      "chars": 5889,
+      "sha256Pdf": "5ba675ff0af4102b",
+      "extraidoEl": "2026-12-19T15:21:34.520Z"
     }
   }
 }
