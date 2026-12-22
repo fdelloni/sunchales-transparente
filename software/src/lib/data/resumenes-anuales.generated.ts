@@ -2,7 +2,7 @@
  * AUTO-GENERADO por scripts/indexar-resumenes-anuales.mjs
  * No editar a mano. Se regenera cada vez que se procesan nuevos PDFs.
  *
- * Última generación: 2026-12-21T18:53:53.156Z
+ * Última generación: 2026-12-22T16:50:38.411Z
  * Total de resúmenes: 14
  */
 
