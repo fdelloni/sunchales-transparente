@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-21
+ * Generado el: 2026-12-22
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1169,6 +1169,8 @@ export const normasOficiales: NormaOficial[] = [
   {id:1408, tipo:"Ordenanza", numero:"3615", anio:2026, fecha:"2026-12-15", titulo:"3615/2026 - Autoriza al DEM a efectuar, durante lo que resta del Ejercicio 2026, modificaciones presupuestarias.", pdf:"1408-digesto.pdf"},
   {id:1409, tipo:"Resolución", numero:"4414", anio:2026, fecha:"2026-12-15", titulo:"4414/2026 - Solicita la baja del ID de agentes e inspectores.", pdf:"1409-digesto.pdf"},
   {id:1410, tipo:"Decreto", numero:"3681", anio:2026, fecha:"2026-12-21", titulo:"3681/2026 - Convoca al Concejo Municipal a sesión extraordinaria para el día 23/12/2026.", pdf:"1410-digesto.pdf"},
+  {id:1411, tipo:"Decreto", numero:"3682", anio:2026, fecha:"2026-12-21", titulo:"3682/2026 - Establece asuntos habilitados por el DEM para su tratamiento en período de sesiones extraordinarias del Concejo Municipal", pdf:"1411-digesto.pdf"},
+  {id:1412, tipo:"Decreto", numero:"3680", anio:2021, fecha:"2021-12-18", titulo:"3680/2026 - Otorga asueto administrativo al personal dependiente de la Administración Pública Municipal los días 24 y 31 de diciembre", pdf:"1412-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =
