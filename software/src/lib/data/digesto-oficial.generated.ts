@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-22
+ * Generado el: 2026-12-23
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1171,6 +1171,8 @@ export const normasOficiales: NormaOficial[] = [
   {id:1410, tipo:"Decreto", numero:"3681", anio:2026, fecha:"2026-12-21", titulo:"3681/2026 - Convoca al Concejo Municipal a sesión extraordinaria para el día 23/12/2026.", pdf:"1410-digesto.pdf"},
   {id:1411, tipo:"Decreto", numero:"3682", anio:2026, fecha:"2026-12-21", titulo:"3682/2026 - Establece asuntos habilitados por el DEM para su tratamiento en período de sesiones extraordinarias del Concejo Municipal", pdf:"1411-digesto.pdf"},
   {id:1412, tipo:"Decreto", numero:"3680", anio:2021, fecha:"2021-12-18", titulo:"3680/2026 - Otorga asueto administrativo al personal dependiente de la Administración Pública Municipal los días 24 y 31 de diciembre", pdf:"1412-digesto.pdf"},
+  {id:1413, tipo:"Decreto", numero:"3683", anio:2026, fecha:"2026-12-21", titulo:"3683/2026 - Promulga la Ordenanza N° 3316/2026.", pdf:"1413-digesto.pdf"},
+  {id:1414, tipo:"Ordenanza", numero:"3316", anio:2026, fecha:"2026-12-21", titulo:"3316/2026 - Modifica el Art. 6 de la Ordenanza N° 2989 y el Art. 1 de la Ordenanza N° 3301. Deroga el inc. 1 del Art. 8 y los Arts. 9 a 12 inclusive de la Ordenanza N° 2989.", pdf:"1414-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =
