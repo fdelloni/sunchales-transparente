@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T19:49:58.160Z",
+  "actualizado": "2026-12-29T17:03:41.173Z",
   "pdfs": [
     {
       "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5615.Boletín Informativo Período Noviembre Diciembre.pdf",
@@ -13810,9 +13810,23 @@
       "descargadoEl": "2026-12-18T15:39:09.864Z",
       "textoExtraido": true,
       "tamanioTextoBytes": 3002
+    },
+    {
+      "urlOriginal": "https://concejosunchales.gob.ar/Archivos/Link/link.5888.Boletín Informativo Período Septiembre - Octubre.pdf",
+      "categoria": "boletines-bimestrales",
+      "categoriaDescripcion": "Boletín informativo bimestral del Concejo",
+      "rutaLocal": "boletines-bimestrales/link.5888.Boletín Informativo Período Septiembre - Octubre.pdf",
+      "nombreArchivo": "link.5888.Boletín Informativo Período Septiembre - Octubre.pdf",
+      "textoEnlace": "Descargar",
+      "fechaContexto": "29/11/26",
+      "tamanioBytes": 2669676,
+      "hashSha256": "32a85cd42bc328ed63371e6fdbecd63f50770ce016f7a6528304b529bc9c750c",
+      "descargadoEl": "2026-12-29T16:58:47.134Z",
+      "textoExtraido": true,
+      "tamanioTextoBytes": 22947
     }
   ],
-  "totalPdfs": 986,
-  "procesado": "2026-12-28T19:51:08.255Z",
-  "totalConTexto": 986
+  "totalPdfs": 987,
+  "procesado": "2026-12-29T17:04:34.333Z",
+  "totalConTexto": 987
 }
