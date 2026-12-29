@@ -5,8 +5,8 @@
 //   https://concejosunchales.gob.ar/boletin-informativo-bimestral.aspx
 //   https://concejosunchales.gob.ar/resumen-anual.aspx
 //
-// Última sincronización: 2026-12-28T19:38:37.888Z
-// Boletines bimestrales: 69
+// Última sincronización: 2026-12-29T16:53:52.994Z
+// Boletines bimestrales: 70
 // Resúmenes anuales: 14
 
 export type TipoPublicacionConcejo = "boletin_bimestral" | "resumen_anual";
@@ -24,6 +24,14 @@ export type PublicacionConcejo = {
 };
 
 export const publicacionesConcejo: PublicacionConcejo[] = [
+  {
+    "tipo": "boletin_bimestral",
+    "idPublicacion": 5888,
+    "titulo": "Boletín informativo correspondiente al período Septiembre - Octubre",
+    "fechaPublicacion": "2026-11-29",
+    "urlDetalle": "https://concejosunchales.gob.ar/boletin-informativo-bimestral-detalle.aspx?id=5888",
+    "urlPdf": "https://concejosunchales.gob.ar/Archivos/Link/link.5888.Boletín Informativo Período Septiembre - Octubre.pdf"
+  },
   {
     "tipo": "boletin_bimestral",
     "idPublicacion": 5845,
@@ -693,7 +701,7 @@ export const publicacionesConcejo: PublicacionConcejo[] = [
 export const publicacionesConcejoMeta = {
   fuenteBoletines: "https://concejosunchales.gob.ar/boletin-informativo-bimestral.aspx",
   fuenteResumenes: "https://concejosunchales.gob.ar/resumen-anual.aspx",
-  sincronizadoEl: "2026-12-28T19:38:37.888Z",
-  totalBoletines: 69,
+  sincronizadoEl: "2026-12-29T16:53:52.994Z",
+  totalBoletines: 70,
   totalResumenes: 14,
 } as const;

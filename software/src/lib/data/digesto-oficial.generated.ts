@@ -3,7 +3,7 @@
  * Fuente: https://sunchales.miportal.ar/digesto
  * API:    https://api.miportal.ar/sunchales/digInicio (accion=primerIngreso)
  *
- * Generado el: 2026-12-28
+ * Generado el: 2026-12-29
  *
  * Estos datos son sincronizados directamente del sistema oficial del municipio.
  * El campo "estado" (vigente / modificada / derogada) NO existe en el modelo
@@ -1173,6 +1173,8 @@ export const normasOficiales: NormaOficial[] = [
   {id:1412, tipo:"Decreto", numero:"3680", anio:2021, fecha:"2021-12-18", titulo:"3680/2026 - Otorga asueto administrativo al personal dependiente de la Administración Pública Municipal los días 24 y 31 de diciembre", pdf:"1412-digesto.pdf"},
   {id:1413, tipo:"Decreto", numero:"3683", anio:2026, fecha:"2026-12-21", titulo:"3683/2026 - Promulga la Ordenanza N° 3316/2026.", pdf:"1413-digesto.pdf"},
   {id:1414, tipo:"Ordenanza", numero:"3316", anio:2026, fecha:"2026-12-21", titulo:"3316/2026 - Modifica el Art. 6 de la Ordenanza N° 2989 y el Art. 1 de la Ordenanza N° 3301. Deroga el inc. 1 del Art. 8 y los Arts. 9 a 12 inclusive de la Ordenanza N° 2989.", pdf:"1414-digesto.pdf"},
+  {id:1415, tipo:"Ordenanza", numero:"3317", anio:2026, fecha:"2026-12-23", titulo:"3317/2026 - Aprueba el Plan de Mejoras y Desarrollo en Materia de Cloacas para el año 2027.", pdf:"1415-digesto.pdf"},
+  {id:1416, tipo:"Decreto", numero:"3684", anio:2026, fecha:"2026-12-23", titulo:"3684/2026 - Promulga la Ordenanza N° 3317/2026.", pdf:"1416-digesto.pdf"},
 ];
 
 export const conteoPorTipo: Record<TipoNormaOficial, number> =
