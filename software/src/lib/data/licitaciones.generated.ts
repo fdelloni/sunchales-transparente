@@ -4,7 +4,7 @@
 // Fuente oficial:
 // https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/
 //
-// Última sincronización: 2026-12-30T16:43:47.036Z
+// Última sincronización: 2026-12-31T16:55:06.869Z
 // Total licitaciones extraídas: 68
 
 export type ProcedimientoOficial =
@@ -2431,7 +2431,7 @@ export const licitacionesOficiales: LicitacionOficial[] = [
 
 export const licitacionesMeta = {
   fuenteUrl: "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
-  sincronizadoEl: "2026-12-30T16:43:47.036Z",
+  sincronizadoEl: "2026-12-31T16:55:06.869Z",
   total: 68,
   porAnio: {
   "2016": 8,
