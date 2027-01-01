@@ -5,7 +5,7 @@
 //   https://concejosunchales.gob.ar/boletin-informativo-bimestral.aspx
 //   https://concejosunchales.gob.ar/resumen-anual.aspx
 //
-// Última sincronización: 2026-12-31T16:55:04.362Z
+// Última sincronización: 2027-01-01T17:01:12.258Z
 // Boletines bimestrales: 70
 // Resúmenes anuales: 14
 
@@ -701,7 +701,7 @@ export const publicacionesConcejo: PublicacionConcejo[] = [
 export const publicacionesConcejoMeta = {
   fuenteBoletines: "https://concejosunchales.gob.ar/boletin-informativo-bimestral.aspx",
   fuenteResumenes: "https://concejosunchales.gob.ar/resumen-anual.aspx",
-  sincronizadoEl: "2026-12-31T16:55:04.362Z",
+  sincronizadoEl: "2027-01-01T17:01:12.258Z",
   totalBoletines: 70,
   totalResumenes: 14,
 } as const;
